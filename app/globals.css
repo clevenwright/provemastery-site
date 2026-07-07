@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --bg-muted: #f1f5f4;
+  --accent: #059669;
+  --accent-soft: #34d399;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-bg-muted: var(--bg-muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer base {
+  * { margin: 0; box-sizing: border-box; }
+}
+
+html { scroll-behavior: auto; }
+
+body {
+  width: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.aurora { position: absolute; inset: 0; overflow: hidden; }
+.blob { position: absolute; border-radius: 50%; filter: blur(90px); mix-blend-mode: multiply; opacity: 0.55; will-change: transform; }
+.b1 { width: 60vw; height: 60vw; top: -12%; left: -6%; background: radial-gradient(circle, #d1fae5 0%, transparent 70%); animation: drift1 18s ease-in-out infinite alternate; }
+.b2 { width: 54vw; height: 54vw; top: 4%; right: -8%; background: radial-gradient(circle, #cfe9e5 0%, transparent 70%); animation: drift2 21s ease-in-out infinite alternate; }
+.b3 { width: 50vw; height: 50vw; bottom: -14%; left: 10%; background: radial-gradient(circle, #dbeafe 0%, transparent 70%); animation: drift3 24s ease-in-out infinite alternate; }
+.b4 { width: 46vw; height: 46vw; bottom: -6%; right: 6%; background: radial-gradient(circle, #cbf3e1 0%, transparent 70%); animation: drift4 20s ease-in-out infinite alternate; }
+.b5 { width: 40vw; height: 40vw; top: 30%; left: 36%; background: radial-gradient(circle, #e2e8f0 0%, transparent 70%); animation: drift5 22s ease-in-out infinite alternate; }
+@keyframes drift1 { from { transform: translate(0,0) scale(1); } to { transform: translate(7%,6%) scale(1.12); } }
+@keyframes drift2 { from { transform: translate(0,0) scale(1.05); } to { transform: translate(-6%,4%) scale(0.95); } }
+@keyframes drift3 { from { transform: translate(0,0) scale(1); } to { transform: translate(5%,-6%) scale(1.1); } }
+@keyframes drift4 { from { transform: translate(0,0) scale(0.98); } to { transform: translate(-5%,-5%) scale(1.08); } }
+@keyframes drift5 { from { transform: translate(0,0) scale(1); } to { transform: translate(4%,5%) scale(1.14); } }
+@media (prefers-reduced-motion: reduce) { .blob { animation: none; } }
