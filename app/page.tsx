@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import Reveal from "@/components/Reveal";
+import RigorValidationSection from "@/components/RigorValidationSection";
 import Waitlist from "@/components/Waitlist";
 
 export default function Home() {
@@ -58,6 +59,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <RigorValidationSection />
 
       <section id="proof" className="scroll-mt-24 bg-[var(--foreground)] px-6 py-32 text-center text-white">
         <div className="mx-auto max-w-3xl">
