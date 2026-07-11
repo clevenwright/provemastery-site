@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { SplitText } from "gsap/SplitText";
 import { useGSAP } from "@gsap/react";
 import Aurora from "./Aurora";
+import Seal from "./Seal";
 import Waitlist from "./Waitlist";
 
 gsap.registerPlugin(SplitText, useGSAP);
@@ -35,6 +36,7 @@ export default function Hero() {
       <Aurora />
       <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 py-24 text-center text-[var(--foreground)]">
         <div className="brand mb-8 flex flex-col items-center">
+          <Seal className="mb-6 h-24 w-auto sm:h-28" />
           <span className="text-[clamp(2.5rem,7.5vw,6rem)] font-semibold leading-none tracking-tight">
             Prove<span className="text-[var(--accent)]">Mastery</span>
           </span>
