@@ -34,8 +34,12 @@ const cards = [
     body: "This is our signature difference. We do not just trust the AI's grading, we measure it. The platform lets human experts grade the same work and quantifies how closely the AI agrees with them, so our claims are auditable, not just asserted.",
   },
   {
-    title: "Reproducible by design",
-    body: "Scoring is built to be consistent and reproducible, so the same evidence yields the same result every time. For anyone who has to defend a training outcome to a regulator or auditor, that reproducibility is everything.",
+    title: "Scoring that checks itself",
+    body: "Two independent methods compute every mastery score and must agree before a result stands. If they ever diverge, the system flags it instead of quietly averaging the difference. It is the same discipline auditors use, with no single source of truth grading its own work.",
+  },
+  {
+    title: "Reproducible, and continuously proven",
+    body: "Consistency is not a promise here, it is tested around the clock. The same evidence always produces the same result, and the system automatically re-verifies its own scoring on every release. It even runs a deliberate failure test on itself, so we know the checks actually catch problems rather than rubber-stamping them. Reproducibility you can audit, not just take on faith.",
   },
 ];
 
