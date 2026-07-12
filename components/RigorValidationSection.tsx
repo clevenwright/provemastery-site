@@ -39,7 +39,15 @@ const cards = [
   },
   {
     title: "Reproducible, and continuously proven",
-    body: "Consistency is not a promise here, it is tested around the clock. The same evidence always produces the same result, and the system automatically re-verifies its own scoring on every release. It even runs a deliberate failure test on itself, so we know the checks actually catch problems rather than rubber-stamping them. Reproducibility you can audit, not just take on faith.",
+    body: "Consistency is not a promise here, it is tested around the clock. The same evidence always produces the same result, and the system automatically re-verifies its own scoring on every release. It continuously challenges its own grading with adversarial cases designed to trip it up, and hardens against any it finds, so the checks keep catching real problems rather than rubber-stamping them. Reproducibility you can audit, not just take on faith.",
+  },
+  {
+    title: "It grows harder to fool over time",
+    body: "The system gets sharper, not staler. We stress-test our own grading with deliberately tricky answers, the kind designed to slip past an AI. When we find a soft spot, we tighten the grading and add the case to a permanent library of challenges the system must keep passing. Every real-world edge case makes the next learner's result more trustworthy. Most AI tools quietly drift. Ours is engineered to improve.",
+  },
+  {
+    title: "A human is always one click away",
+    body: "AI does the work, and humans stay in charge. If a learner ever feels a response missed the mark or a grade was off, one click sends it to a human expert for review, with no penalty and never a silent change to their score. Those reviews also feed back in, making the system stronger. Real oversight, built in rather than bolted on.",
   },
 ];
 
