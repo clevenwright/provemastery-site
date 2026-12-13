@@ -184,7 +184,11 @@ export default function Home() {
       <footer className="px-6 py-12 text-center text-sm text-black/40">
         <p>ProveMastery, a product of Pyrigen Incorporated</p>
         <p className="mt-2">
-          <a href="/privacy" className="hover:text-black/70">Privacy Policy</a>
+          <a href="/privacy" className="hover:text-black/70">Privacy Notice</a>
+          <span className="mx-2">·</span>
+          <a href="/terms" className="hover:text-black/70">Terms of Use</a>
+          <span className="mx-2">·</span>
+          <a href="/privacy/website" className="hover:text-black/70">Website Privacy Policy</a>
           <span className="mx-2">·</span>
           <a href="mailto:hello@pyrigen.com" className="hover:text-black/70">hello@pyrigen.com</a>
         </p>
